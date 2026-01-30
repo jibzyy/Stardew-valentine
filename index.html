@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Stardew Companion">
+  <meta name="theme-color" content="#7fbf7f">
+  <title>Stardew Companion</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div id="app">
+    <h1 id="title"></h1>
+
+    <div id="dialogueBox">
+      <p id="dialogueText"></p>
+      <div id="buttons"></div>
+    </div>
+
+    <div id="hearts" class="hidden">💖💖💖</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

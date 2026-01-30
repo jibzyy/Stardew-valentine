@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: 'Press Start 2P', monospace;
+  background: #7fbf7f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+}
+
+#dialogueBox {
+  background: #f3e5ab;
+  border: 6px solid #5a3b1e;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px;
+  width: 100%;
+  background: #c68642;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.hidden {
+  display: none;
+}
+
+#hearts {
+  font-size: 32px;
+  animation: float 2s infinite;
+}
+
+#dialogueText {
+  white-space: pre-line;
+}
+
+
+@keyframes float {
+  0% { opacity: 0; transform: translateY(10px); }
+  50% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
